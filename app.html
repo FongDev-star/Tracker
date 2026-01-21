@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="balance-container">
+        <h4>Total Balance</h4>
+        <h2 id="balance">$0.00</h2>
+      </div>
+
+      <div class="summary">
+        <div class="income-container">
+          <div class="income">
+            <h4>Total Income</h4>
+            <i class="bx bx-up-arrow-alt"></i>
+          </div>
+          <h2 id="income-amount">$0.00</h2>
+        </div>
+        <div class="expense-container">
+          <div class="expense">
+            <h4>Total Expense</h4>
+            <i class="bx bx-down-arrow-alt"></i>
+          </div>
+          <h2 id="expense-amount">$0.00</h2>
+        </div>
+      </div>
+
+      <div class="transaction">
+        <h3>Recent Transactions</h3>
+        <ul id="transaction-list">
+          <!-- <li class="transaction-item income">
+            <span>Salary</span>
+            <div class="amount">
+              <span>+$500</span>
+              <button class="delete-btn">
+                <i class="bx bx-trash"></i>
+              </button>
+            </div>
+          </li> -->
+        </ul>
+      </div>
+
+      <div class="add-transaction">
+        <form id="form-control">
+          <button type="button" class="screen active add-screen">+</button>
+
+          <div class="screen form-screen">
+            <h3>Add Transaction</h3>
+            <div id="form-group">
+              <label for="description">Description</label>
+              <input
+                type="text"
+                id="description"
+                placeholder="Enter description..."
+                required />
+            </div>
+            <div id="form-group">
+              <label for="amount">Amount</label>
+              <input
+                type="number"
+                id="amount"
+                placeholder="Enter amount..."
+                required />
+                <small>Use Negative(-) for expense</small>
+            </div>
+
+            <button id="submit" type="submit">Add Transaction</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
